@@ -1,0 +1,16 @@
+import = [
+    "~/.config/alacritty/themes/themes/gotham.toml"
+]
+
+# Run Neofetch on terminal startup
+[shell]
+program = "/bin/bash"
+args = ["-c", "neofetch; exec bash"]
+
+[font]
+#size = 11.0
+size = 7.0
+
+[window]
+startup_mode = "Maximized"
+opacity = 0.85
